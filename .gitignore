@@ -1,61 +1,45 @@
 # Dependencies
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+**/node_modules/
 
 # Build output
 dist/
-build/
+**/dist/
+dist-ssr/
+**/dist-ssr/
 
-# Environment variables
+# Environment variables and secrets
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Contract artifacts
-contracts/managed/
-
-# Deployment info
-deployment.json
-
-# Wallet seed (sensitive)
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# IDE files
-.vscode/settings.json
-.idea/
-*.swp
-*.swo
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
 
 # Logs
 logs/
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Runtime data
-pids/
-*.pid
-*.seed
-*.pid.lock
+# Local files
+*.local
 
-# Coverage directory
-coverage/
+# macOS
+.DS_Store
 
-# Private state
-*-state/
-
-# Temporary files
-tmp/
-temp/
-
-# Midnight network state (per-network seeds, deploy addresses)
+# Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# Midnight local state and databases
 .midnight-state.json
-
-# Midnight wallet sync state (per-network serialized wallet state cache)
 .midnight-wallet-state/
 midnight-level-db/
